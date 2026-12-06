@@ -19,6 +19,7 @@ electron/build/
 
 # Generated build and release output
 dist/
+release-*/
 build/
 backend/build/
 electron/build/
