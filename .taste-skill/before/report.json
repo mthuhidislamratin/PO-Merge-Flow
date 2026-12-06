@@ -1,0 +1,1930 @@
+{
+ "url": "http://127.0.0.1:5173",
+ "at": "2026-10-28T09:32:37.179Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 2,
+   "filled": [
+    0.93,
+    0.87
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 978,
+     "screens": 1.1,
+     "words": 102,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "PO MergeFlow",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 32,
+     "vw": 2.2,
+     "font": "Inter",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.5,
+     "top": 61,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "PO MergeFlow",
+     "words": 2,
+     "lines": 1,
+     "size": 32,
+     "font": "Inter"
+    },
+    "headings": [
+     {
+      "text": "PO MergeFlow",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 61,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "+",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 2,
+      "font": "Inter",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.03,
+      "top": 282,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 2,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      26,
+      29,
+      32
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 32,
+      "vw": 2.2,
+      "font": "Inter",
+      "text": "PO MergeFlow"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 7,
+     "microLabelShare": 0.168,
+     "microSamples": [
+      "Operations dashboard",
+      "Start a batch",
+      "Batch files",
+      "Unique products",
+      "Total qty",
+      "Total VAT"
+     ],
+     "upperShare": 0.2,
+     "centerShare": 0.17,
+     "smallText": 6
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f4f6",
+     "bodyBgHsl": {
+      "h": 220,
+      "s": 0.14,
+      "l": 0.96
+     },
+     "dark": false,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#374151",
+       "share": 0.17
+      },
+      {
+       "color": "#64748b",
+       "share": 0.17
+      },
+      {
+       "color": "#172033",
+       "share": 0.13
+      },
+      {
+       "color": "#6b7280",
+       "share": 0.13
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#e5e7eb",
+      "hsl": {
+       "h": 220,
+       "s": 0.13,
+       "l": 0.91
+      },
+      "fg": "#1f2937"
+     },
+     "lowContrast": [
+      {
+       "text": "PDF files only · up to 25 MB per file",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 12.2,
+       "fg": "#778397",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 7,
+     "radius": 10,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "App details",
+      "Export report",
+      "Process PDFs",
+      "Clear",
+      "Excel"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "section.panel.upload-panel → rgba(15, 23, 42, 0.043) 0px 6px 20px 0px",
+      "section.panel.files-panel → rgba(15, 23, 42, 0.043) 0px 6px 20px 0px",
+      "div.metric-card → rgba(30, 64, 175, 0.055) 0px 5px 14px 0px",
+      "div.metric-card → rgba(30, 64, 175, 0.055) 0px 5px 14px 0px"
+     ],
+     "gradients": 5,
+     "scrims": 0,
+     "gradientSamples": [
+      "label.upload-dropzone → radial-gradient(circle at 90% 10%, rgba(147, 197, 253, 0.28), rgba(0, 0, 0, 0) 42%), linear-gradient(135deg, r",
+      "div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)",
+      "div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)",
+      "div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)"
+     ],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 11,
+     "dashed": 2,
+     "blurred": 0,
+     "roundedBoxes": 12,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 522
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 107,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 978,
+    "margins": {
+     "left": 39,
+     "right": 58
+    },
+    "sections": [],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "PO MergeFlow",
+      "size": 32,
+      "top": 61,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 39,
+      "n": 3
+     },
+     {
+      "x": 112,
+      "n": 1
+     },
+     {
+      "x": 629,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.12,
+    "voidBox": {
+     "x": 180,
+     "y": 600,
+     "w": 1260,
+     "h": 120
+    }
+   },
+   "app": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "dark": false,
+    "ground": "#f3f4f6",
+    "sidebar": null,
+    "topbar": null,
+    "canvas": {
+     "left": 39,
+     "right": 42
+    },
+    "hero": {
+     "text": "PO MergeFlow",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 32,
+     "vw": 2.2,
+     "font": "Inter",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.5,
+     "top": 61,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 0,
+    "layout": {
+     "panels": 9,
+     "firstScreen": 9,
+     "ragged": [],
+     "voids": [
+      {
+       "gap": 69,
+       "at": 418,
+       "panel": "Selected PDFs 0"
+      },
+      {
+       "gap": 43,
+       "at": 325,
+       "panel": "Purchase orders"
+      }
+     ]
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 12,
+     "radii": [
+      [
+       14,
+       9
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       16,
+       1
+      ]
+     ],
+     "heavyBorders": 1,
+     "borderSamples": [
+      "#7da8e8 on #ffffff (2.43:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 8,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 1,
+     "tabularShare": 0,
+     "kpiMax": 26.4
+    },
+    "rows": {
+     "count": 1,
+     "median": 47
+    },
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0.29,
+     "tiny": 1,
+     "tinySamples": [
+      "PDF 10px"
+     ],
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      26,
+      32
+     ]
+    },
+    "title": {
+     "text": "PO MergeFlow",
+     "size": 32,
+     "top": 61
+    },
+    "colourShare": 0.028
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 2,
+   "filled": [
+    0.86,
+    0.92
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 1416,
+     "screens": 1.4,
+     "words": 102,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "PO MergeFlow",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 32,
+     "vw": 4.2,
+     "font": "Inter",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.5,
+     "top": 61,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "PO MergeFlow",
+     "words": 2,
+     "lines": 1,
+     "size": 32,
+     "font": "Inter"
+    },
+    "headings": [
+     {
+      "text": "PO MergeFlow",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 61,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "+",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 3.8,
+      "font": "Inter",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 282,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "0",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 26.4,
+      "vw": 3.4,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 876,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "0.00",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26.4,
+      "vw": 3.4,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.42,
+      "top": 876,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "৳ 0.00",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 26.4,
+      "vw": 3.4,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 1004,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "৳ 0.00",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 26.4,
+      "vw": 3.4,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.42,
+      "top": 1004,
+      "tag": "strong",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 6,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      26,
+      29,
+      32
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 32,
+      "vw": 4.2,
+      "font": "Inter",
+      "text": "PO MergeFlow"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 7,
+     "microLabelShare": 0.168,
+     "microSamples": [
+      "Operations dashboard",
+      "Start a batch",
+      "Batch files",
+      "Unique products",
+      "Total qty",
+      "Total VAT"
+     ],
+     "upperShare": 0.2,
+     "centerShare": 0.17,
+     "smallText": 6
+    },
+    "eyebrows": [
+     {
+      "text": "Unique products",
+      "above": "0",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 849
+     },
+     {
+      "text": "Total qty",
+      "above": "0.00",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 849
+     },
+     {
+      "text": "Total VAT",
+      "above": "৳ 0.00",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 977
+     },
+     {
+      "text": "Total amount",
+      "above": "৳ 0.00",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 977
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f4f6",
+     "bodyBgHsl": {
+      "h": 220,
+      "s": 0.14,
+      "l": 0.96
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 145,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#374151",
+       "share": 0.17
+      },
+      {
+       "color": "#64748b",
+       "share": 0.17
+      },
+      {
+       "color": "#172033",
+       "share": 0.13
+      },
+      {
+       "color": "#6b7280",
+       "share": 0.13
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#e5e7eb",
+      "hsl": {
+       "h": 220,
+       "s": 0.13,
+       "l": 0.91
+      },
+      "fg": "#1f2937"
+     },
+     "lowContrast": [
+      {
+       "text": "PDF files only · up to 25 MB per file",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 12.2,
+       "fg": "#778397",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 4,
+     "radius": 10,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "App details",
+      "Export report",
+      "Process PDFs",
+      "Clear"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "section.panel.upload-panel → rgba(15, 23, 42, 0.043) 0px 6px 20px 0px",
+      "section.panel.files-panel → rgba(15, 23, 42, 0.043) 0px 6px 20px 0px",
+      "div.metric-card → rgba(30, 64, 175, 0.055) 0px 5px 14px 0px",
+      "div.metric-card → rgba(30, 64, 175, 0.055) 0px 5px 14px 0px"
+     ],
+     "gradients": 5,
+     "scrims": 0,
+     "gradientSamples": [
+      "label.upload-dropzone → radial-gradient(circle at 90% 10%, rgba(147, 197, 253, 0.28), rgba(0, 0, 0, 0) 42%), linear-gradient(135deg, r",
+      "div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)",
+      "div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)",
+      "div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)"
+     ],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 11,
+     "dashed": 2,
+     "blurred": 0,
+     "roundedBoxes": 12,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 832
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 107,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 1416,
+    "margins": {
+     "left": 37,
+     "right": 39
+    },
+    "sections": [
+     {
+      "sel": "section.panel.upload-panel",
+      "tag": "section",
+      "top": 145,
+      "height": 361,
+      "words": 19,
+      "media": 0,
+      "middle": 12,
+      "heading": {
+       "text": "Purchase orders",
+       "size": 17,
+       "tag": "h2"
+      },
+      "left": 39,
+      "right": 39,
+      "textLeft": 39,
+      "textRight": 67,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.panel.files-panel",
+      "tag": "section",
+      "top": 522,
+      "height": 294,
+      "words": 24,
+      "media": 0,
+      "middle": 66,
+      "heading": {
+       "text": "Selected PDFs",
+       "size": 17,
+       "tag": "h2"
+      },
+      "left": 39,
+      "right": 293,
+      "textLeft": 39,
+      "textRight": 293,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.summary-grid",
+      "tag": "section",
+      "top": 832,
+      "height": 240,
+      "words": 11,
+      "media": 0,
+      "middle": 246,
+      "heading": {
+       "text": "0.00",
+       "size": 26,
+       "tag": "strong"
+      },
+      "left": 37,
+      "right": 256,
+      "textLeft": 37,
+      "textRight": 256,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.panel.review-panel",
+      "tag": "section",
+      "top": 1088,
+      "height": 172,
+      "words": 18,
+      "media": 0,
+      "middle": 41,
+      "heading": {
+       "text": "Review table",
+       "size": 17,
+       "tag": "h2"
+      },
+      "left": 39,
+      "right": 39,
+      "textLeft": 39,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "PO MergeFlow",
+      "size": 32,
+      "top": 61,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 39,
+      "n": 4
+     },
+     {
+      "x": 112,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "dark": false,
+    "ground": "#f3f4f6",
+    "sidebar": null,
+    "topbar": null,
+    "canvas": {
+     "left": 37,
+     "right": -341
+    },
+    "hero": {
+     "text": "PO MergeFlow",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 32,
+     "vw": 4.2,
+     "font": "Inter",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.5,
+     "top": 61,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 0,
+    "layout": {
+     "panels": 9,
+     "firstScreen": 7,
+     "ragged": [],
+     "voids": [
+      {
+       "gap": 43,
+       "at": 325,
+       "panel": "Purchase orders"
+      }
+     ]
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 12,
+     "radii": [
+      [
+       14,
+       9
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       16,
+       1
+      ]
+     ],
+     "heavyBorders": 1,
+     "borderSamples": [
+      "#7da8e8 on #ffffff (2.43:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 8,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 1,
+     "tabularShare": 0,
+     "kpiMax": 26.4
+    },
+    "rows": {
+     "count": 1,
+     "median": 47
+    },
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0.29,
+     "tiny": 1,
+     "tinySamples": [
+      "PDF 10px"
+     ],
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      26,
+      32
+     ]
+    },
+    "title": {
+     "text": "PO MergeFlow",
+     "size": 32,
+     "top": 61
+    },
+    "colourShare": 0.054
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.92,
+    0.79,
+    0.73
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 1748,
+     "screens": 2.1,
+     "words": 102,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "PO MergeFlow",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 32,
+     "vw": 8.2,
+     "font": "Inter",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.5,
+     "top": 53,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "PO MergeFlow",
+     "words": 2,
+     "lines": 1,
+     "size": 32,
+     "font": "Inter"
+    },
+    "headings": [
+     {
+      "text": "PO MergeFlow",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.57,
+      "top": 53,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "+",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 7.4,
+      "font": "Inter",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.11,
+      "top": 331,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "0",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 26.4,
+      "vw": 6.8,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.85,
+      "top": 916,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "0.00",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26.4,
+      "vw": 6.8,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.85,
+      "top": 1044,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "৳ 0.00",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 26.4,
+      "vw": 6.8,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.85,
+      "top": 1172,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "৳ 0.00",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 26.4,
+      "vw": 6.8,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.85,
+      "top": 1300,
+      "tag": "strong",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 6,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      26,
+      29,
+      32
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 32,
+      "vw": 8.2,
+      "font": "Inter",
+      "text": "PO MergeFlow"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 7,
+     "microLabelShare": 0.168,
+     "microSamples": [
+      "Operations dashboard",
+      "Start a batch",
+      "Batch files",
+      "Unique products",
+      "Total qty",
+      "Total VAT"
+     ],
+     "upperShare": 0.2,
+     "centerShare": 0.17,
+     "smallText": 6
+    },
+    "eyebrows": [
+     {
+      "text": "Unique products",
+      "above": "0",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 889
+     },
+     {
+      "text": "Total qty",
+      "above": "0.00",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 1017
+     },
+     {
+      "text": "Total VAT",
+      "above": "৳ 0.00",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 1145
+     },
+     {
+      "text": "Total amount",
+      "above": "৳ 0.00",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12.5,
+      "top": 1273
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f4f6",
+     "bodyBgHsl": {
+      "h": 220,
+      "s": 0.14,
+      "l": 0.96
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 197,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#374151",
+       "share": 0.17
+      },
+      {
+       "color": "#64748b",
+       "share": 0.17
+      },
+      {
+       "color": "#172033",
+       "share": 0.13
+      },
+      {
+       "color": "#6b7280",
+       "share": 0.13
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#e5e7eb",
+      "hsl": {
+       "h": 220,
+       "s": 0.13,
+       "l": 0.91
+      },
+      "fg": "#1f2937"
+     },
+     "lowContrast": [
+      {
+       "text": "PDF files only · up to 25 MB per file",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 12.2,
+       "fg": "#778397",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 4,
+     "radius": 10,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "App details",
+      "Export report",
+      "Process PDFs",
+      "Clear"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "section.panel.upload-panel → rgba(15, 23, 42, 0.043) 0px 6px 20px 0px",
+      "section.panel.files-panel → rgba(15, 23, 42, 0.043) 0px 6px 20px 0px",
+      "div.metric-card → rgba(30, 64, 175, 0.055) 0px 5px 14px 0px",
+      "div.metric-card → rgba(30, 64, 175, 0.055) 0px 5px 14px 0px"
+     ],
+     "gradients": 5,
+     "scrims": 0,
+     "gradientSamples": [
+      "label.upload-dropzone → radial-gradient(circle at 90% 10%, rgba(147, 197, 253, 0.28), rgba(0, 0, 0, 0) 42%), linear-gradient(135deg, r",
+      "div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)",
+      "div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)",
+      "div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)"
+     ],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 11,
+     "dashed": 2,
+     "blurred": 0,
+     "roundedBoxes": 12,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 167,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 1748,
+    "margins": {
+     "left": 28,
+     "right": 28
+    },
+    "sections": [
+     {
+      "sel": "header.topbar",
+      "tag": "header",
+      "top": 12,
+      "height": 167,
+      "words": 8,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "PO MergeFlow",
+       "size": 32,
+       "tag": "h1"
+      },
+      "left": 34,
+      "right": 34,
+      "textLeft": 71,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.panel.upload-panel",
+      "tag": "section",
+      "top": 197,
+      "height": 355,
+      "words": 19,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Purchase orders",
+       "size": 17,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 28,
+      "textLeft": 28,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.panel.files-panel",
+      "tag": "section",
+      "top": 568,
+      "height": 288,
+      "words": 24,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Selected PDFs",
+       "size": 17,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 104,
+      "textLeft": 28,
+      "textRight": 104,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.summary-grid",
+      "tag": "section",
+      "top": 872,
+      "height": 496,
+      "words": 11,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "0.00",
+       "size": 26,
+       "tag": "strong"
+      },
+      "left": 29,
+      "right": 235,
+      "textLeft": 29,
+      "textRight": 235,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.panel.review-panel",
+      "tag": "section",
+      "top": 1384,
+      "height": 166,
+      "words": 7,
+      "media": 0,
+      "middle": 41,
+      "heading": {
+       "text": "Review table",
+       "size": 17,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 28,
+      "textLeft": 28,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.panel.export-panel",
+      "tag": "section",
+      "top": 1566,
+      "height": 170,
+      "words": 7,
+      "media": 0,
+      "middle": 12,
+      "heading": {
+       "text": "Export options",
+       "size": 17,
+       "tag": "h2"
+      },
+      "left": 28,
+      "right": 137,
+      "textLeft": 28,
+      "textRight": 153,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "PO MergeFlow",
+      "size": 32,
+      "top": 53,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 28,
+      "n": 4
+     },
+     {
+      "x": 104,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 5,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "dark": false,
+    "ground": "#f3f4f6",
+    "sidebar": null,
+    "topbar": null,
+    "canvas": {
+     "left": 28,
+     "right": -708
+    },
+    "hero": {
+     "text": "PO MergeFlow",
+     "words": 2,
+     "chars": 12,
+     "lines": 1,
+     "size": 32,
+     "vw": 8.2,
+     "font": "Inter",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.5,
+     "top": 53,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 0,
+    "layout": {
+     "panels": 9,
+     "firstScreen": 3,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 12,
+     "radii": [
+      [
+       14,
+       9
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       16,
+       1
+      ]
+     ],
+     "heavyBorders": 1,
+     "borderSamples": [
+      "#7da8e8 on #ffffff (2.43:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 8,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 1,
+     "tabularShare": 0,
+     "kpiMax": 26.4
+    },
+    "rows": {
+     "count": 1,
+     "median": 47
+    },
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0.29,
+     "tiny": 1,
+     "tinySamples": [
+      "PDF 10px"
+     ],
+     "sizes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      26,
+      32
+     ]
+    },
+    "title": {
+     "text": "PO MergeFlow",
+     "size": 32,
+     "top": 53
+    },
+    "colourShare": 0.06
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "7 tiny uppercase letter-spaced labels (e.g. \"Operations dashboard\", \"Start a batch\", \"Batch files\", \"Unique products\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "5 gradient fill(s): label.upload-dropzone → radial-gradient(circle at 90% 10%, rgba(147, 197, 253, 0.28), rgba(0, 0, 0, 0) 42%), linear-gradient(135deg, r | div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%) | div.metric-card → linear-gradient(145deg, rgb(255, 255, 255) 0%, rgb(248, 250, 252) 72%, rgb(238, 246, 255) 100%)",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"PDF files only · up to 25 MB per file\" 3.8:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "dev-server",
+   "width": 1440,
+   "message": "This page is served by a development server (Vite, webpack or Next in dev mode).",
+   "fix": "Run the last gate on the production build too (vite build && vite preview, next build && next start, or the built index.html): minifiers and bundlers change the CSS a visitor receives.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "panel-void",
+   "width": 1440,
+   "message": "2 card(s) hold a blank band inside: 69px in \"Selected PDFs 0\", 43px in \"Purchase orders\".",
+   "fix": "A card stretches to its neighbour only when it has content to fill. Keep a legend or a note directly under its chart (only an action or a total may sit at a stretched card's foot), let a short card keep its own height (align-items: start), and let a filtered block shrink to its rows."
+  },
+  {
+   "level": "WARN",
+   "id": "app-title-size",
+   "width": 390,
+   "message": "The h1 is 32px (\"PO MergeFlow\").",
+   "fix": "An app screen is not a landing page: the title is 18-32px (20-24px on a phone)."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "D:\\WorkSpace\\PO MergeFlow\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "D:\\WorkSpace\\PO MergeFlow\\.taste-skill\\before\\desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "D:\\WorkSpace\\PO MergeFlow\\.taste-skill\\before\\tablet-fold.jpg",
+   "pages": [
+    "D:\\WorkSpace\\PO MergeFlow\\.taste-skill\\before\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "D:\\WorkSpace\\PO MergeFlow\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "D:\\WorkSpace\\PO MergeFlow\\.taste-skill\\before\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

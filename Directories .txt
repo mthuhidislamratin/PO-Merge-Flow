@@ -1,0 +1,3 @@
+APK release - frontend\src-tauri\gen\android\app\build\outputs\apk\
+
+Key - C:\Users\<your-username>\AppData\Local\PO MergeFlow\signing\

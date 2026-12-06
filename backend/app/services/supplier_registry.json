@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "suppliers": [
+    {
+      "id": "aci",
+      "name": "ACI",
+      "version": "1",
+      "parser_id": "generic_column",
+      "country": "BD",
+      "brand_patterns": ["\\bACI\\b", "\\bACI\\s+Limited\\b"],
+      "feature_patterns": [
+        {"pattern": "\\barticle description\\b", "reason": "Article Description header found", "weight": 0.07},
+        {"pattern": "\\bnet po\\.?\\s*value\\b", "reason": "Net PO Value footer found", "weight": 0.08},
+        {"pattern": "\\bpur\\.?\\s*price\\b", "reason": "Pur. Price column found", "weight": 0.06},
+        {"pattern": "\\bunit vat\\b", "reason": "Unit VAT column found", "weight": 0.04}
+      ]
+    },
+    {
+      "id": "fresh",
+      "name": "Fresh",
+      "version": "1",
+      "parser_id": "fresh",
+      "country": "BD",
+      "brand_patterns": ["\\bFresh\\s+Foods?(?:\\s+(?:Ltd\\.?|Limited))?\\b", "\\bFresh\\s+Villa\\b"],
+      "feature_patterns": [
+        {"pattern": "\\bord(?:er)?\\s*qty\\b", "reason": "ORD QTY found", "weight": 0.10},
+        {"pattern": "\\bnet\\s+amount\\b", "reason": "NET AMOUNT found", "weight": 0.09},
+        {"pattern": "\\bbarcode\\b", "reason": "Barcode column found", "weight": 0.06},
+        {"pattern": "\\btotal\\s+vat\\b", "reason": "TOTAL VAT column found", "weight": 0.04},
+        {"pattern": "\\bnet\\s*price\\b", "reason": "NET PRICE column found", "weight": 0.04}
+      ]
+    },
+    {
+      "id": "best_buy",
+      "name": "Best Buy",
+      "version": "1",
+      "parser_id": "best_buy",
+      "country": "BD",
+      "brand_patterns": ["\\bBest\\s+Buy\\b"],
+      "feature_patterns": [
+        {"pattern": "\\bdsd\\b", "reason": "DSD purchase-order marker found", "weight": 0.08},
+        {"pattern": "\\barticle description\\b", "reason": "Article Description header found", "weight": 0.06},
+        {"pattern": "\\bnet\\s+amount\\b", "reason": "NET AMOUNT found", "weight": 0.06},
+        {"pattern": "\\bpo\\s+qty\\b", "reason": "PO Qty column found", "weight": 0.05}
+      ]
+    },
+    {
+      "id": "agora",
+      "name": "Agora",
+      "version": "1",
+      "parser_id": "agora",
+      "country": "BD",
+      "brand_patterns": ["\\bAgora\\b"],
+      "feature_patterns": [
+        {"pattern": "\\bean\\s+no\\b", "reason": "EAN No column found", "weight": 0.10},
+        {"pattern": "\\b(?:article|item)\\s+code\\b", "reason": "Item code column found", "weight": 0.05},
+        {"pattern": "\\btotal\\s+amount\\b", "reason": "Total Amount column found", "weight": 0.06},
+        {"pattern": "\\bunit\\s+vat\\b", "reason": "Unit VAT column found", "weight": 0.04}
+      ]
+    },
+    {
+      "id": "shopno",
+      "name": "Shopno",
+      "version": "1",
+      "parser_id": "generic_column",
+      "country": "BD",
+      "brand_patterns": ["\\bShopno\\b", "\\bShwapno\\b"],
+      "feature_patterns": [
+        {"pattern": "\\barticle description\\b", "reason": "Article Description header found", "weight": 0.08},
+        {"pattern": "\\bpo\\s+qty\\b", "reason": "PO Qty column found", "weight": 0.06},
+        {"pattern": "\\bnet\\s+po\\.?\\s*value\\b", "reason": "Net PO Value footer found", "weight": 0.07},
+        {"pattern": "\\btotal\\s+vat\\b", "reason": "Total VAT column found", "weight": 0.04}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "auxly": {
+      "command": "node",
+      "args": [
+        "c:\\Users\\ASUS\\.vscode\\extensions\\tzamun-arabia.auxly-extension-0.1.8\\dist\\mcp-server\\index.js"
+      ],
+      "env": {
+        "AUXLY_WORKSPACE_PATH": "d:\\work-space\\PO MergeFlow",
+        "AUXLY_API_URL": "https://auxly.tzamun.com"
+      }
+    }
+  },
+  "git.ignoreLimitWarning": true
+}

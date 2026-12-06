@@ -1,0 +1,58 @@
+node_modules
+electron/binaries/
+electron/build/
+
+# Auxly - AI Task Management (internal data)
+.auxly/
+.pycache/
+.pytest_cache/
+.venv/
+.venv-moved-broken/
+
+# Documentation files are kept locally but not committed.
+*.md
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Generated build and release output
+dist/
+build/
+release-*/
+backend/build/
+electron/build/
+
+data/supplier_registry.sqlite3*
+backend/data/supplier_registry.sqlite3*
+
+# Runtime-generated data
+data/exports/
+data/temp/
+data/uploads/
+backend/app/exports/
+backend/app/temp/
+backend/app/uploads/
+
+# Tauri and mobile application files
+/frontend/src-tauri/
+
+node_modules/
+.next/
+out/
+dist/
+build/
+.cache/
+
+*.log
+.env
+.env.local
+
+*.zip
+*.rar
+
+coverage/
+
+.vercel/

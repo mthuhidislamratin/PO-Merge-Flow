@@ -1,0 +1,29 @@
+{
+  "name": "pdf-merger-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/*.test.js",
+    "tauri": "tauri",
+    "backend:build": "powershell -ExecutionPolicy Bypass -File ../scripts/build-backend.ps1",
+    "tauri:build": "npm run backend:build && tauri build",
+    "android:init": "tauri android init",
+    "android:apk": "node scripts/build-android.mjs apk",
+    "android:apk:release": "node scripts/build-android.mjs release-apk",
+    "android:aab": "node scripts/build-android.mjs aab"
+  },
+  "dependencies": {
+    "@tauri-apps/plugin-dialog": "^2.7.3",
+    "@tauri-apps/plugin-fs": "^2.5.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.4",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^7.3.6"
+  }
+}

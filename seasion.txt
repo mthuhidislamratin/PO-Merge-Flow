@@ -1,0 +1,130 @@
+PO MergeFlow - complete chat session summary
+
+Scope covered in this chat
+--------------------------
+The work progressed through supplier marketplace planning/prototype, document intelligence,
+unsupported-PDF testing, unsupported supplier request verification, and the local auto-learning
+supplier registry. The user's latest instruction was to include frontend, backend, and the
+commands/verification performed across this chat.
+
+Product and UX work
+-------------------
+- Defined the Supplier Marketplace concept and its growth, request, voting, leaderboard,
+  notifications, premium, analytics, and template-onboarding goals.
+- Built a local marketplace prototype and documented the proposed broader system in
+  SUPPLIER-MARKETPLACE.md.
+- Marketplace support requests and voting in that prototype use browser localStorage. They are
+  device-local demo data, not a shared server-side queue.
+- Added document-recognition diagnostics to the application, including supplier/status evidence,
+  extraction confidence components, parser strategy, OCR state, sample rows, and unsupported
+  parser-discovery drafts.
+- Added a review flow to the diagnostics UI for naming an unknown supplier and mapping its PDF
+  columns before activating a reusable template.
+- Preserved the existing application themes and dark-mode styling and added responsive styling
+  for the registry mapping form.
+
+Backend and parser work
+-----------------------
+- Added/extended the document-intelligence analysis flow: PDF structure inspection, supported
+  supplier recognition, text/scanned classification, optional Tesseract OCR, column/header
+  discovery, generic extraction, confidence estimates, and unknown parser-candidate reports.
+- Added a local supplier-learning registry persisted as JSON below the configured application
+  data directory (LEARNED_REGISTRY_PATH).
+- Unknown-document fingerprints include header and footer keywords, detected column labels,
+  horizontal table-layout anchors, totals labels, and supplier identity clues. Repeated
+  observations of equivalent layouts update their candidate rather than retaining PDF content.
+- Similarity thresholds are 84% for a registered-template match and 56% for a suggestion.
+  These scores are structural heuristics, not calibrated accuracy probabilities. Pending
+  candidates are not treated as active parsers.
+- Added explicit supplier registration with canonical field mappings. Description and quantity
+  mappings are required; selected source columns must exist in the fingerprint. Supplier parser
+  versions increment on subsequent registration.
+- Added learned-layout extraction that uses saved mappings and PDF word positions; OCR word
+  positions are used when available. It returns the existing product-row shape.
+- Registered templates track version, last seen, total matches, and the rate of matches that
+  produced at least one row. This is a non-empty-extraction metric, not audited field accuracy.
+- Added FastAPI routes:
+    GET  /api/intelligence/registry
+    POST /api/intelligence/registry/register
+- Integrated registry matching and fingerprint capture into document analysis, so each unknown
+  analysis is observed and eligible registered matches can select the learned parser.
+- Added Electron IPC forwarding for JSON request bodies used by template registration.
+- The Android application uses a separate Rust processing implementation; this Python JSON
+  learning registry is not integrated into Android.
+- Updated DOCUMENT-INTELLIGENCE.md with registry behavior, endpoints, limitations, and platform
+  boundaries.
+
+PDF testing and observed behavior
+---------------------------------
+- Tested pdf-samples/unknown-test.pdf as an unsupported purchase-order-like document.
+- Initial prior test established the PDF was text-based and contained a SuperStore invoice-like
+  layout with one item; the older extraction path returned zero rows and UNKNOWN supplier.
+- Verified the marketplace's unsupported-supplier request was saved only in browser localStorage,
+  survived reload, and was not sent to a shared queue. The temporary test request was removed.
+- Tested the completed learning loop using unknown-test.pdf: captured the fingerprint, mapped
+  its columns, registered the template, then reanalyzed the same PDF. The second analysis
+  selected learned_layout at 100% similarity and extracted a row.
+
+Frontend files and responsibilities
+-----------------------------------
+- frontend/src/DocumentIntelligenceResults.jsx: confidence/recognition display and supplier
+  template review/registration form.
+- frontend/src/DocumentIntelligenceResults.css: responsive and dark-mode styles for the review
+  form and diagnostics.
+- frontend/src/main.jsx: API request body forwarding and wiring of registration submission.
+- electron/main.js: forwards encoded JSON request bodies/content type over the desktop IPC bridge.
+- Earlier in the conversation, marketplace and document-intelligence UI components were added;
+  marketplace support requests remain local-only.
+
+Backend and test files and responsibilities
+-------------------------------------------
+- backend/app/core/config.py: local learned-registry path.
+- backend/app/services/supplier_learning.py: fingerprint identity, similarity scoring, candidate
+  observation, template registration/versioning, success metrics, and local JSON persistence.
+- backend/app/services/learned_parser.py: extraction from approved field mappings and PDF/OCR
+  word geometry.
+- backend/app/services/document_intelligence.py: document analysis, fingerprint construction,
+  match routing, and learned-parser invocation.
+- backend/app/api/routes/batches.py: registry listing/registration API routes.
+- backend/tests/test_document_intelligence.py: unknown fingerprints, mapping/registration,
+  learned repeat recognition, version increment, OCR geometry, and analysis behavior.
+- backend/tests/test_ipc.py: JSON request body forwarding through the Python IPC adapter.
+- Earlier document-intelligence work also added batch and parser tests and documentation.
+
+Commands and verification performed in this chat
+-------------------------------------------------
+- Backend focused tests:
+    Set-Location backend; python -m pytest tests\test_document_intelligence.py tests\test_ipc.py -q
+    Result during development: 12 passed; after added tests: 13 passed.
+- Full backend test suite:
+    Set-Location backend; python -m pytest -q
+    Result: 47 passed, 1 third-party ReportLab deprecation warning.
+- Python syntax/bytecode compilation:
+    Set-Location backend; python -m compileall -q app tests
+    Result: passed.
+- Frontend production build:
+    Set-Location frontend; npm run build
+    Result: Vite production build passed.
+- Whitespace/error check:
+    git diff --check -- <changed feature paths>
+    Result: no reported whitespace errors.
+- End-to-end local PDF exercise:
+    A temporary registry was used to analyze unknown-test.pdf, register its detected description
+    and quantity mappings, and analyze it again. Result: UNKNOWN/new_candidate on first pass,
+    registered_match at 100.0 similarity on repeat, learned_layout selected, one row extracted.
+- Repository inspection commands included git status --short, targeted file views/searches,
+  Python compile/test commands, and npm build. Existing unrelated dirty/deleted workspace files
+  were not reverted.
+
+Known limitations and follow-up
+-------------------------------
+- Similarity and confidence values are heuristics, not measured extraction accuracy.
+- Extraction success currently means at least one row was produced; totals/field correctness
+  still need human validation and labeled fixtures.
+- OCR depends on a working Tesseract executable and language data. OCR word geometry is carried
+  into learned extraction when available.
+- Local templates and candidates are stored on the current device; no shared marketplace or
+  cloud learning service was implemented.
+- Android does not yet share the Python registry or learned parser.
+- Earlier testing found a batch status response that could report “Processing in progress” after
+  completion; this was not addressed as part of the learning-registry request.

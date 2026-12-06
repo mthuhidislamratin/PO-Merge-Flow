@@ -1,0 +1,85 @@
+{
+  "name": "po-merge-flow",
+  "productName": "PO Merge Flow",
+  "version": "4.2.8",
+  "description": "Consolidate purchase-order PDF product rows into reviewable reports.",
+  "author": "Tauhid Ratin",
+  "private": true,
+  "main": "electron/main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mthuhidislamratin/PO-Merge-Flow.git"
+  },
+  "scripts": {
+    "prestart": "npm run build",
+    "start": "electron .",
+    "build": "npm --prefix frontend install && npm --prefix frontend run backend:build && npm --prefix frontend run build && node scripts/check-electron-assets.js",
+    "dist": "npm run build && electron-builder --win nsis",
+    "release": "npm run build && electron-builder --win nsis --publish always",
+    "android:apk": "npm --prefix frontend run android:apk",
+    "android:apk:release": "npm --prefix frontend run android:apk:release",
+    "release:all": "powershell -ExecutionPolicy Bypass -File scripts/release-all.ps1",
+    "android:aab": "npm --prefix frontend run android:aab"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.9"
+  },
+  "devDependencies": {
+    "electron": "^44.4.5",
+    "electron-builder": "^26.15.3",
+    "express": "^5.1.0",
+    "multer": "^2.3.0",
+    "pdf-parse": "^2.4.5"
+  },
+  "build": {
+    "appId": "com.tauhidratin.pomergeflow",
+    "productName": "PO Merge Flow",
+    "directories": {
+      "output": "release-${version}",
+      "buildResources": "electron/assets"
+    },
+    "files": [
+      "electron/**/*",
+      "!electron/binaries/**",
+      "frontend/dist/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "electron/binaries/po-mergeflow-backend.exe",
+        "to": "backend/po-mergeflow-backend.exe"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "electron/assets/icon.ico",
+      "artifactName": "PO-Merge-Flow-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PO Merge Flow",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "mthuhidislamratin",
+        "repo": "PO-Merge-Flow",
+        "releaseType": "release"
+      }
+    ]
+  }
+}

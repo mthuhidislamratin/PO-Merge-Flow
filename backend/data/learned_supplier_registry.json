@@ -1,0 +1,199 @@
+{
+  "schema_version": 2,
+  "suppliers": [],
+  "candidates": [
+    {
+      "id": "09eb0b1b-ef45-4ea5-8a57-776cf364cbcb",
+      "fingerprintId": "d9fa220eb23318c2966532bfeb76ed81db39c3fde6b9ec7e1f35b82adb44c104",
+      "fingerprint": {
+        "headerKeywords": [],
+        "footerKeywords": [],
+        "columnNames": [],
+        "tableLayout": {
+          "columnPositions": [],
+          "columnCount": 0,
+          "alignedXAnchors": 0,
+          "pageCount": 1,
+          "hasSampleRows": false
+        },
+        "totalsLabels": [],
+        "supplierIdentityClues": [],
+        "suggestedName": null,
+        "detectedColumnFields": []
+      },
+      "suggestedName": null,
+      "firstSeen": "2026-10-29T06:30:01.259505+00:00",
+      "lastSeen": "2026-10-29T06:34:01.019106+00:00",
+      "observations": 8
+    },
+    {
+      "id": "65282cb9-215c-4249-a453-a9d214cfbaf1",
+      "fingerprintId": "3f8eacb3c3db562aca2668758ca018e80c6fc52781a59f73ab88a9907669f8dd",
+      "fingerprint": {
+        "headerKeywords": [
+          "po100001",
+          "article",
+          "description",
+          "qty",
+          "uom",
+          "pur",
+          "price",
+          "unit",
+          "vat",
+          "net",
+          "amount",
+          "sample",
+          "product",
+          "value"
+        ],
+        "footerKeywords": [],
+        "columnNames": [
+          "Article Description",
+          "Description",
+          "PO Qty",
+          "Qty",
+          "UOM",
+          "Unit",
+          "Price",
+          "Unit VAT",
+          "Total VAT",
+          "Net Price",
+          "Total Amount",
+          "Amount",
+          "Product",
+          "VAT Value"
+        ],
+        "tableLayout": {
+          "columnPositions": [
+            0.061,
+            0.101,
+            0.141
+          ],
+          "columnCount": 14,
+          "alignedXAnchors": 3,
+          "pageCount": 1,
+          "hasSampleRows": true
+        },
+        "totalsLabels": [
+          "net\\s+vat\\s+value",
+          "total\\s+vat(?:\\s+value)?",
+          "net\\s+po\\.?\\s*value"
+        ],
+        "supplierIdentityClues": [
+          "po100001",
+          "article",
+          "description",
+          "qty",
+          "uom",
+          "pur",
+          "price",
+          "unit",
+          "vat",
+          "net",
+          "amount",
+          "sample",
+          "product",
+          "value"
+        ],
+        "suggestedName": "Sample Product",
+        "detectedColumnFields": [
+          "description",
+          "net_amount",
+          "quantity",
+          "unit",
+          "unit_price",
+          "vat"
+        ]
+      },
+      "suggestedName": "Sample Product",
+      "firstSeen": "2026-10-29T06:31:44.353762+00:00",
+      "lastSeen": "2026-10-29T06:32:53.678794+00:00",
+      "observations": 4
+    },
+    {
+      "id": "78a2dd49-678f-4385-938d-a16d96ff5396",
+      "fingerprintId": "ceb316b3ec669145af32158515685ac3bce285008031339094ed8e3c665d7ab9",
+      "fingerprint": {
+        "headerKeywords": [
+          "po100001",
+          "article",
+          "description",
+          "qty",
+          "uom",
+          "pur",
+          "price",
+          "unit",
+          "vat",
+          "net",
+          "amount",
+          "sample",
+          "product"
+        ],
+        "footerKeywords": [],
+        "columnNames": [
+          "Article Description",
+          "Description",
+          "PO Qty",
+          "Qty",
+          "UOM",
+          "Unit",
+          "Price",
+          "Unit VAT",
+          "Total VAT",
+          "Net Price",
+          "Total Amount",
+          "Amount",
+          "Product"
+        ],
+        "tableLayout": {
+          "columnPositions": [
+            0.061,
+            0.101
+          ],
+          "columnCount": 13,
+          "alignedXAnchors": 2,
+          "pageCount": 1,
+          "hasSampleRows": true
+        },
+        "totalsLabels": [
+          "total\\s+vat(?:\\s+value)?"
+        ],
+        "supplierIdentityClues": [
+          "po100001",
+          "article",
+          "description",
+          "qty",
+          "uom",
+          "pur",
+          "price",
+          "unit",
+          "vat",
+          "net",
+          "amount",
+          "sample",
+          "product"
+        ],
+        "suggestedName": "Sample Product",
+        "detectedColumnFields": [
+          "description",
+          "net_amount",
+          "quantity",
+          "unit",
+          "unit_price",
+          "vat"
+        ]
+      },
+      "suggestedName": "Sample Product",
+      "firstSeen": "2026-10-29T06:31:44.385395+00:00",
+      "lastSeen": "2026-10-29T06:32:53.719324+00:00",
+      "observations": 4
+    }
+  ],
+  "statistics": {
+    "totalPdfsProcessed": 41,
+    "unknownPdfsEncountered": 41,
+    "recognizedPdfs": 0,
+    "failedRecognitions": 25,
+    "suppliersLearned": 0
+  }
+}
