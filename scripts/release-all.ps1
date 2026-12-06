@@ -242,13 +242,13 @@ releaseDate: "$releaseDate"
     --draft `
     --title "PO Merge Flow $version" `
     --generate-notes `
-    --repo "mthuhidislamratin/PO-MergeFlow"
+    --repo "mthuhidislamratin/PO-Merge-Flow"
   if ($LASTEXITCODE -ne 0) {
     throw "Could not create the draft GitHub release $releaseTag."
   }
   $githubReleaseCreated = $true
 
-  & $gh.Source release edit $releaseTag --draft=false --latest --repo "mthuhidislamratin/PO-MergeFlow"
+  & $gh.Source release edit $releaseTag --draft=false --latest --repo "mthuhidislamratin/PO-Merge-Flow"
   if ($LASTEXITCODE -ne 0) {
     throw "Could not publish the GitHub release $releaseTag."
   }
@@ -259,7 +259,7 @@ releaseDate: "$releaseDate"
   Write-Host "  Windows: $windowsInstaller"
   Write-Host "  Android: $androidInstaller ($([math]::Round((Get-Item $androidInstaller).Length / 1MB, 1)) MB)"
   Write-Host "  Update manifest: $updateManifest"
-  Write-Host "  GitHub release: https://github.com/mthuhidislamratin/PO-MergeFlow/releases/tag/$releaseTag"
+  Write-Host "  GitHub release: https://github.com/mthuhidislamratin/PO-Merge-Flow/releases/tag/$releaseTag"
   Write-Host "The Android signing key is stored outside the repository at $signingDirectory. Back up this key and its encrypted password file together."
 } catch {
   foreach ($path in $filesToUpdate) {
@@ -276,7 +276,7 @@ releaseDate: "$releaseDate"
   Remove-Item Env:ANDROID_KEY_PASSWORD -ErrorAction SilentlyContinue
   Remove-Variable signingPassword, passwordBytes, encryptedPassword -ErrorAction SilentlyContinue
   if ($githubReleaseCreated -and -not $githubReleasePublished) {
-    & $gh.Source release delete "v$version" --yes --cleanup-tag --repo "mthuhidislamratin/PO-MergeFlow" 2>$null
+    & $gh.Source release delete "v$version" --yes --cleanup-tag --repo "mthuhidislamratin/PO-Merge-Flow" 2>$null
   }
   if (Test-Path $windowsStagingDirectory) {
     Remove-Item -LiteralPath $windowsStagingDirectory -Recurse -Force

@@ -11,7 +11,6 @@ electron/build/
 
 # Documentation files are kept locally but not committed.
 *.md
-
 # Local configuration and logs
 .env
 .env.*
@@ -21,7 +20,6 @@ electron/build/
 # Generated build and release output
 dist/
 build/
-release-*/
 backend/build/
 electron/build/
 
@@ -43,7 +41,6 @@ node_modules/
 .next/
 out/
 dist/
-build/
 .cache/
 
 *.log
